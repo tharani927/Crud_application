@@ -1,0 +1,108 @@
+/* Page center */
+body {
+    background-color: #19c9ca;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+    margin: 0;
+}
+
+/* Main container (card) */
+.container {
+    background: #369a9b;
+    padding: 25px;
+    width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+
+    animation: fadeIn 0.7s ease-in-out;
+}
+
+/* Form inputs */
+.form input {
+    width: 90%;
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 4px;
+    border: none;
+}
+
+/* Input focus effect */
+input:focus {
+    outline: none;
+    border: 2px solid black;
+}
+
+/* Buttons */
+button {
+    padding: 6px 15px;
+    cursor: pointer;
+    margin-top: 8px;
+    border: none;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+/* Button hover animation */
+button:hover {
+    background-color: black;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Table */
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+/* Table borders */
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+/* Table cells */
+th, td {
+    padding: 6px;
+    text-align: center;
+}
+
+/* Action buttons spacing */
+.actions button {
+    margin: 2px;
+}
+
+/* Row animation */
+tbody tr {
+    animation: slideIn 0.4s ease;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
